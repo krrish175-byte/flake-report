@@ -1,0 +1,14 @@
+# Binaries
+flake-report
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test data / Reports
+junit-samples/
+test-data/
+report.html
+test-report.html
+*.xml
+*.json
